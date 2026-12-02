@@ -1,5 +1,5 @@
 {
-    "name": "github-repository-list",
+    "name": "github-repo-explorer",
     "version": "1.0.0",
     "license": "MIT",
     "private": true,
@@ -10,7 +10,7 @@
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/hebertpazian/github-repository-list"
+        "url": "https://github.com/hebertpaziam/github-repo-explorer"
     },
     "keywords": [
         "GitHub",
